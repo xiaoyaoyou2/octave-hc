@@ -1,0 +1,1 @@
+SECRET = 'octave_default_secret';
